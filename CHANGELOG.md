@@ -16,6 +16,7 @@
 - 六个共用同一数据层的模型工具：`reading_state`、`reading_guide`、`reading_source`、`reading_thread`、`reading_mark`、`reading_note`。
 - `/read status [集数]` 命令。
 - 通用初始化脚本 `scripts/setup-project.mjs` 与可运行的虚构示例项目。
+- README 增加六页工作台的真实截图（来自示例项目《雾港来信》）。
 
 ### 已知边界
 
