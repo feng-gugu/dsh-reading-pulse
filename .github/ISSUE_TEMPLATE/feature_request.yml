@@ -1,0 +1,20 @@
+name: 功能建议
+description: 提出新的阅读场景、格式或界面改进
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你在读什么？卡在哪里？
+      placeholder: 例如“我在读有 60 篇分章笔记的历史书，希望按章追踪问题”
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: 你希望读脉怎么帮
+  - type: textarea
+    id: materials
+    attributes:
+      label: 资料格式
+      placeholder: 笔记是 Markdown / Obsidian / 其他；原著是 EPUB / PDF / TXT / 其他；尽量不要粘贴受版权保护的内容

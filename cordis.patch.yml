@@ -1,0 +1,5 @@
+- insert:
+    - id: reading-pulse-remote
+      name: 'dsh-reading-pulse/remote'
+    - id: reading-pulse
+      name: 'dsh-reading-pulse'

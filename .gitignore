@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+node_modules/
+*.tgz
+*.tar.gz
+npm-debug.log*
+.npm/
+coverage/
+.dsh-reading-pulse/

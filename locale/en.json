@@ -1,0 +1,9 @@
+{
+  "meta": {
+    "title": "Reading Pulse",
+    "description": "Turns dense commentary notes and the original novel into a guided reading trail: layered episode notes, character calculations, glossary cards, comprehension checkpoints, and cross-episode threads.",
+    "detail": "docs/DETAIL.md"
+  },
+  "name": "Reading Pulse",
+  "description": "A session view for reading dense commentary beside the original novel."
+}

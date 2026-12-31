@@ -1,0 +1,33 @@
+name: 问题反馈
+description: 报告读脉的安装、解析或界面问题
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: 请先确认没有粘贴 API Key、个人笔记、个人路径或受版权保护的书稿。
+  - type: input
+    id: version
+    attributes:
+      label: 读脉版本
+      placeholder: 例如 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: dsh
+    attributes:
+      label: DSH 版本与系统
+      placeholder: 例如 DSH 0.4.0-rc.1 / macOS
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: 打开哪个页面、点了什么、期望看到什么、实际看到什么
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 相关日志或截图
+      description: 请先去掉个人内容

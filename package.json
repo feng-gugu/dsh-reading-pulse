@@ -1,0 +1,89 @@
+{
+  "name": "dsh-reading-pulse",
+  "version": "0.1.0",
+  "description": "读脉：把解说笔记与原著排成可跟上的阅读脉络。先看骨架，再看人物算盘与场景，把还卡着的问题和跨集线索留在手边。支持 EPUB/TXT/Markdown/HTML/DOCX，并在本机有可选工具时读取 PDF/AZW3/MOBI。",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./remote": "./lib/remote.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "locale",
+    "docs",
+    "examples",
+    "icon.svg",
+    "src",
+    "scripts",
+    "cordis.patch.yml",
+    "README.md",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "engines": {
+    "dsh": "^0.4.0-rc.1",
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-typert-protocol": "*"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-typert-protocol": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "build:client": "node scripts/build-client.mjs",
+    "check": "node scripts/build-client.mjs --check && node scripts/check-syntax.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "prepack": "npm run build:client && npm run check",
+    "setup": "node scripts/setup-project.mjs",
+    "setup:sample": "node scripts/setup-sample.mjs"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "reading",
+    "novel",
+    "notes",
+    "obsidian",
+    "epub",
+    "pdf",
+    "docx",
+    "reading-comprehension"
+  ],
+  "license": "MIT",
+  "author": "feng-gugu",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/feng-gugu/dsh-reading-pulse.git"
+  },
+  "homepage": "https://github.com/feng-gugu/dsh-reading-pulse#readme",
+  "bugs": {
+    "url": "https://github.com/feng-gugu/dsh-reading-pulse/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
